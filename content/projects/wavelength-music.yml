@@ -1,6 +1,6 @@
-title: Wavelength Music Streaming Service
-description: Designed and developed the user interface for an indie music streaming service, focusing on discovery features and creating a unique, engaging listening experience using custom audio visualizations.
-image: https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80 # Example image related to music/audio
+title: XulHub
+description: A modular quiz platform where people can create interactive exercises. Its SDK lets developers add and deploy new question types through an exercise store.
+image: /hero/random-4.avif
 url: "#"
-tags: ["UI Design", "Front-End Dev", "Animation"]
-date: "2023"
+tags: ["Go", "Vue", "Modular Platform", "SDK"]
+date: "2024-01-01"

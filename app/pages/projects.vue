@@ -47,13 +47,10 @@ defineOgImage('Portfolio', { title, description })
           class="flex items-center gap-2"
         >
           <UButton
-            :label="page.links[0]?.label"
-            :to="global.meetingLink"
-            v-bind="page.links[0]"
-          />
-          <UButton
-            :to="`mailto:${global.email}`"
-            v-bind="page.links[1]"
+            v-for="link in page.links"
+            :key="link.label"
+            v-bind="link"
+            :to="link.to || `mailto:${global.email}`"
           />
         </div>
       </template>

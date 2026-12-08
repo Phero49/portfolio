@@ -33,11 +33,10 @@ defineProps<{
           delay: 0.1
         }"
       >
-        <UColorModeAvatar
+        <UAvatar
+          text="PM"
+          aria-label="Pemphero Mkuka"
           class="size-18 ring ring-default ring-offset-3 ring-offset-bg"
-          :light="global.picture?.light!"
-          :dark="global.picture?.dark!"
-          :alt="global.picture?.alt!"
         />
       </Motion>
     </template>
@@ -111,7 +110,7 @@ defineProps<{
             variant="ghost"
             class="gap-2"
             :to="global.available ? global.meetingLink : ''"
-            :label="global.available ? 'Available for new projects' : 'Not available at the moment'"
+            :label="global.available ? 'Open to full-time roles' : 'Not available at the moment'"
           >
             <template #leading>
               <span class="relative flex size-2">

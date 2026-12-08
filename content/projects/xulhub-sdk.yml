@@ -1,0 +1,6 @@
+title: XulHub SDK
+description: An SDK for third-party XulHub exercises to communicate with the parent application, enabling custom exercise types to integrate with the platform.
+image: /hero/random-5.avif
+url: "#"
+tags: ["SDK", "JavaScript", "Integration"]
+date: "2024-01-01"
